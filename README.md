@@ -1,6 +1,6 @@
 # Python Coding Problems 🐍
 
-Welcome to **Python Coding Problems** by [CodeWithLearning](https://www.youtube.com/).
+Welcome to **Python Coding Problems** by [CodeWithLearning](https://youtube.com/@codewithlearning?si=aGq100b43XfgjhdF).
 
 This repository contains a collection of 100 Python coding problems designed to improve problem-solving skills and strengthen Python fundamentals.
 
@@ -20,7 +20,7 @@ Each problem is explained step by step in the corresponding YouTube video, with 
 
 | No. | Problem | Solution |
 |---|---|---|
-| 01 | Check Whether a Number Is Even or Odd | [View Code](01_even_or_odd.py) |
+| 01 | Check Whether a Number Is Even or Odd | [View Code](https://github.com/codewithlearning/python-coding-problems/blob/main/01_even_or_odd.py) |
 | 02 | Check Positive, Negative or Zero | Coming Soon |
 | 03 | Find the Largest of Two Numbers | Coming Soon |
 | 04 | Find the Largest of Three Numbers | Coming Soon |
@@ -57,7 +57,7 @@ Coming Soon
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USERNAME/python-coding-problems.git
+   git clone https://github.com/codewithlearning/python-coding-problems.git
    ```
 
 2. Navigate to the project directory:
@@ -82,7 +82,7 @@ For additional practice, attempt the challenge provided at the end of each YouTu
 
 Follow the complete series on **CodeWithLearning**:
 
-[100 Python Coding Problems | Beginner to Intermediate](YOUTUBE_PLAYLIST_LINK)
+[100 Python Coding Problems | Beginner to Intermediate](https://youtube.com/playlist?list=PLTlI3g4hEIkg&si=pLFssmUKSaQY7xvu)
 
 ## 🤝 Contributions
 
