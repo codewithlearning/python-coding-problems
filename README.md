@@ -21,7 +21,7 @@ Each problem is explained step by step in the corresponding YouTube video, with 
 | No. | Problem | Solution |
 |---|---|---|
 | 01 | Check Whether a Number Is Even or Odd | [View Code](https://github.com/codewithlearning/python-coding-problems/blob/main/01_even_or_odd.py) |
-| 02 | Check Positive, Negative or Zero | Coming Soon |
+| 02 | Check Positive, Negative or Zero | [View Code](https://github.com/codewithlearning/python-coding-problems/blob/main/02_positive_negative_zero.py) |
 | 03 | Find the Largest of Two Numbers | Coming Soon |
 | 04 | Find the Largest of Three Numbers | Coming Soon |
 | 05 | Check Divisibility by 5 | Coming Soon |
